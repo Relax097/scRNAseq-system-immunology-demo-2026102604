@@ -1,0 +1,14 @@
+# R
+*.Rhistory
+*.RData
+*.rds
+
+# raw data
+data/raw/*
+
+# results
+results/*
+figures/*
+
+# macOS
+.DS_Store
