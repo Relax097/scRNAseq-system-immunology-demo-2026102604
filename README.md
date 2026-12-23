@@ -17,6 +17,7 @@ Load 10X Genomics scRNA-seq data and create a Seurat object.
 Perform quality control, normalization, dimensional reduction, clustering, UMAP visualization, marker gene analysis and immune marker visualization.
 
 Directory structure
+```
 scRNAseq-system-immunology-demo-2026102604
 ├── README.md
 ├── .gitignore
@@ -33,3 +34,4 @@ scRNAseq-system-immunology-demo-2026102604
 │   └── figure1/
 └── docs/
     └── analysis_notes.md
+```
